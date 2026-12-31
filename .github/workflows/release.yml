@@ -1,11 +1,6 @@
 name: Release
 
-on:
-  push:
-    tags:
-      - "v*"
-  workflow_dispatch: { }
-
+on: workflow_dispatch
 env:
   GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
   BUCKET: ${{ secrets.CLI_OSS_BUCKET }}
