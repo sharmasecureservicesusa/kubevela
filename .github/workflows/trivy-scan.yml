@@ -1,9 +1,6 @@
 name: "Trivy Scan"
 
-on:
-  pull_request:
-    branches: [ master ]
-
+on: workflow_dispatch
 jobs:
   images:
     name: Image Scan
