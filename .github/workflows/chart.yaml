@@ -1,11 +1,6 @@
 name: Publish Chart
 
-on:
-  push:
-    tags:
-      - "v*"
-  workflow_dispatch: { }
-
+on: workflow_dispatch
 env:
   BUCKET: ${{ secrets.OSS_BUCKET }}
   ENDPOINT: ${{ secrets.OSS_ENDPOINT }}
