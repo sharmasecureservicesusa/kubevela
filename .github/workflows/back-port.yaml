@@ -1,9 +1,5 @@
 name: Backport
-on:
-  pull_request_target:
-    types:
-      - closed
-
+on: workflow_dispatch
 jobs:
   # align with crossplane's choice https://github.com/crossplane/crossplane/blob/master/.github/workflows/backport.yml
   open-pr:
