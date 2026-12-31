@@ -1,12 +1,5 @@
 name: sync-api
-on:
-  push:
-    paths:
-      - 'apis/**'
-      - 'pkg/oam/**'
-    tags:
-      - "v*"
-
+on: workflow_dispatch
 jobs:
   sync-core-api:
     runs-on: ubuntu-20.04
